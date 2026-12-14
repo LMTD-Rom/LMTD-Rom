@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 250" width="860" height="250">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#131C38"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gridFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.22"/>
+    </linearGradient>
+    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clipCard">
+      <rect x="1" y="1" width="858" height="248" rx="14"/>
+    </clipPath>
+    <style>
+      .title { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 800; font-size: 40px; fill: #F8FAFC; letter-spacing: 2.5px; }
+      .sub { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 500; font-size: 14.5px; fill: #94A3B8; letter-spacing: 0.8px; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace; font-size: 11px; fill: #38BDF8; letter-spacing: 1px; }
+      .mono-dim { font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace; font-size: 10.5px; fill: #64748B; letter-spacing: 0.6px; }
+      .badge-txt { font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace; font-size: 10.5px; font-weight: 700; fill: #E2E8F0; }
+      .pulse { animation: pulseAnim 2.2s ease-in-out infinite; }
+      .scan { animation: scanMove 6s linear infinite; }
+      .float1 { animation: floatY 4.5s ease-in-out infinite; }
+      .float2 { animation: floatY 5.8s ease-in-out infinite reverse; }
+      .dashFlow { stroke-dasharray: 6 6; animation: dashAnim 1.8s linear infinite; }
+      @keyframes pulseAnim { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @keyframes scanMove { 0% { transform: translateX(-260px); } 100% { transform: translateX(920px); } }
+      @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
+      @keyframes dashAnim { to { stroke-dashoffset: -24; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clipCard)">
+    <!-- Base Dark Background -->
+    <rect x="0" y="0" width="860" height="250" fill="url(#bgGrad)"/>
+
+    <!-- Ambient Glow Orbs -->
+    <circle cx="160" cy="60" r="190" fill="url(#orbCyan)"/>
+    <circle cx="720" cy="180" r="210" fill="url(#orbViolet)"/>
+
+    <!-- Perspective 3D Engine Viewport Grid (Bottom Floor) -->
+    <g stroke="url(#gridFade)" stroke-width="1">
+      <line x1="0" y1="180" x2="860" y2="180"/>
+      <line x1="0" y1="196" x2="860" y2="196"/>
+      <line x1="0" y1="215" x2="860" y2="215"/>
+      <line x1="0" y1="238" x2="860" y2="238"/>
+      <!-- Perspective verticals -->
+      <line x1="430" y1="168" x2="430" y2="250"/>
+      <line x1="360" y1="168" x2="290" y2="250"/>
+      <line x1="290" y1="168" x2="150" y2="250"/>
+      <line x1="220" y1="168" x2="10" y2="250"/>
+      <line x1="500" y1="168" x2="570" y2="250"/>
+      <line x1="570" y1="168" x2="710" y2="250"/>
+      <line x1="640" y1="168" x2="850" y2="250"/>
+    </g>
+
+    <!-- Animated Sweep Scan Beam -->
+    <rect class="scan" x="0" y="0" width="220" height="250" fill="url(#scanGrad)"/>
+
+    <!-- Top HUD Status Bar -->
+    <rect x="28" y="22" width="172" height="24" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+    <circle class="pulse" cx="44" cy="34" r="4.5" fill="#34D399"/>
+    <text x="56" y="38" class="mono" fill="#34D399">ONLINE // LMTD STUDIO</text>
+
+    <text x="652" y="38" class="mono-dim">ENGINE: GODOT 4  |  60 FPS</text>
+
+    <!-- Main Identity Typography -->
+    <text x="32" y="108" class="title">KHASBI DAROJATI</text>
+    <rect x="32" y="121" width="120" height="3.5" rx="2" fill="url(#accentGrad)"/>
+    <text x="32" y="146" class="sub">Indie Game Developer  |  Full-Stack Web &amp; Mobile Engineer</text>
+
+    <!-- Bottom Pill Badges -->
+    <g transform="translate(32, 168)">
+      <rect x="0" y="0" width="128" height="26" rx="6" fill="#1E293B" fill-opacity="0.85" stroke="#38BDF8" stroke-opacity="0.45"/>
+      <text x="14" y="17" class="badge-txt">GODOT 4 / GLSL</text>
+
+      <rect x="138" y="0" width="136" height="26" rx="6" fill="#1E293B" fill-opacity="0.85" stroke="#818CF8" stroke-opacity="0.45"/>
+      <text x="152" y="17" class="badge-txt">TS / REACT / NODE</text>
+
+      <rect x="284" y="0" width="126" height="26" rx="6" fill="#1E293B" fill-opacity="0.85" stroke="#34D399" stroke-opacity="0.45"/>
+      <text x="298" y="17" class="badge-txt">FLUTTER / DART</text>
+    </g>
+
+    <!-- Right-Side Animated 3D Wireframe Gizmo + Scene Node Widget -->
+    <g class="float1" transform="translate(650, 70)">
+      <!-- Isometric 3D Cube Wireframe -->
+      <polygon points="80,10 142,42 142,108 80,140 18,108 18,42" fill="#38BDF8" fill-opacity="0.06" stroke="#38BDF8" stroke-width="1.6"/>
+      <polyline points="18,42 80,74 142,42" fill="none" stroke="#818CF8" stroke-width="1.5"/>
+      <line x1="80" y1="74" x2="80" y2="140" stroke="#818CF8" stroke-width="1.5"/>
+      <polyline points="18,108 80,74 142,108" fill="none" stroke="#38BDF8" stroke-opacity="0.35" class="dashFlow" stroke-width="1.2"/>
+      <!-- 3D Axis Arrows (X red, Y green, Z cyan) -->
+      <line x1="80" y1="74" x2="120" y2="54" stroke="#F43F5E" stroke-width="2.2" stroke-linecap="round"/>
+      <line x1="80" y1="74" x2="80" y2="30" stroke="#34D399" stroke-width="2.2" stroke-linecap="round"/>
+      <line x1="80" y1="74" x2="40" y2="54" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round"/>
+      <circle cx="80" cy="74" r="4" fill="#F8FAFC"/>
+      <text x="124" y="54" class="mono" fill="#F43F5E" font-size="9">X</text>
+      <text x="85" y="30" class="mono" fill="#34D399" font-size="9">Y</text>
+      <text x="28" y="54" class="mono" fill="#38BDF8" font-size="9">Z</text>
+    </g>
+
+    <!-- Floating Decorative HUD Nodes -->
+    <g class="float2">
+      <circle cx="585" cy="95" r="3" fill="#38BDF8" opacity="0.7"/>
+      <circle cx="615" cy="145" r="2.2" fill="#818CF8" opacity="0.6"/>
+      <circle cx="818" cy="88" r="2.5" fill="#34D399" opacity="0.7"/>
+    </g>
+
+    <!-- Corner Tech Brackets -->
+    <path d="M12,28 L12,12 L28,12" fill="none" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.7"/>
+    <path d="M848,28 L848,12 L832,12" fill="none" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.7"/>
+    <path d="M12,222 L12,238 L28,238" fill="none" stroke="#818CF8" stroke-width="2" stroke-opacity="0.7"/>
+    <path d="M848,222 L848,238 L832,238" fill="none" stroke="#818CF8" stroke-width="2" stroke-opacity="0.7"/>
+  </g>
+
+  <!-- Outer Border -->
+  <rect x="1" y="1" width="858" height="248" rx="14" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+</svg>
