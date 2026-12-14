@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E1B4B,100:0EA5E9&height=210&section=header&text=KHASBI%20DAROJATI&fontSize=46&fontColor=F8FAFC&fontAlignY=38&desc=Indie%20Game%20Developer%20%40%20LMTD%20STUDIO%20%7C%20Full-Stack%20%26%20Mobile%20Engineer&descSize=16&descAlignY=62&animation=fadeIn" alt="Khasbi Darojati Banner" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E1B4B,100:0EA5E9&height=210&section=header&text=KHASBI%20DAROJATI&fontSize=46&fontColor=F8FAFC&fontAlignY=38&desc=Indie%20Game%20Developer%20at%20LMTD%20STUDIO%20%7C%20Full-Stack%20and%20Mobile%20Engineer&descSize=16&descAlignY=62&animation=fadeIn" alt="Khasbi Darojati Banner" width="100%" />
 </p>
 
 <!-- Animated Game-Dev / Engineering Tagline -->
